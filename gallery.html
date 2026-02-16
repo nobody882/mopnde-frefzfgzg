@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Portfolio Trompettiste</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Trompettiste</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="gallery.html" class="active">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="page-header-particles">
+            <div class="header-particle particle-1"></div>
+            <div class="header-particle particle-2"></div>
+            <div class="header-particle particle-3"></div>
+            <div class="header-particle particle-4"></div>
+            <div class="header-particle particle-5"></div>
+        </div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-header-title">Galerie</h1>
+                <div class="page-header-divider"></div>
+                <p class="page-header-subtitle">Moments capturés en images</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="concert">Concerts</button>
+                <button class="filter-btn" data-filter="ceremonie">Cérémonies</button>
+                <button class="filter-btn" data-filter="defile">Défilés</button>
+            </div>
+            
+            <div class="gallery-full">
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <video src="image/WhatsApp Video 2026-02-16 at 14.04.52.mp4" controls poster="image/WhatsApp Image 2026-02-16 at 14.08.30.jpeg"></video>
+                        <div class="gallery-overlay">
+                            <h3>Vidéo</h3>
+                            <p>Performance en live</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/1726690433069.jpg" alt="Concert - Photo 1">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 1</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/1726690480905.jpg" alt="Cérémonie - Photo 2">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 2</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_1621360021115.jpg" alt="Défilé - Photo 3">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 3</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17102857038353668.jpg" alt="Concert - Photo 4">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 4</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17102857539442079.jpg" alt="Cérémonie - Photo 5">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 5</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17102857674847851.jpg" alt="Défilé - Photo 6">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 6</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17102857797468711.jpg" alt="Concert - Photo 7">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 7</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17180879964419652.jpg" alt="Cérémonie - Photo 8">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 8</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17283879773124833.jpg" alt="Défilé - Photo 9">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 9</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/FB_IMG_17585261223309426.jpg" alt="Concert - Photo 10">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 10</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG_20230418_003651.png" alt="Cérémonie - Photo 11">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 11</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20220210-WA0067_1.jpg" alt="Défilé - Photo 12">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 12</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0012.jpg" alt="Concert - Photo 13">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 13</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0013.jpg" alt="Cérémonie - Photo 14">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 14</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0014.jpg" alt="Défilé - Photo 15">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 15</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0015.jpg" alt="Concert - Photo 16">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 16</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0016.jpg" alt="Cérémonie - Photo 17">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 17</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20221201-WA0032.jpg" alt="Défilé - Photo 18">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 18</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20230206-WA0208.jpg" alt="Concert - Photo 19">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 19</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20230207-WA0061.jpg" alt="Cérémonie - Photo 20">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 20</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20230213-WA0105.jpg" alt="Défilé - Photo 21">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 21</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20241023-WA0163.jpg" alt="Concert - Photo 22">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 22</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20241023-WA0164.jpg" alt="Cérémonie - Photo 23">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 23</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20241216-WA0137.jpg" alt="Défilé - Photo 24">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 24</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20250311-WA0005.jpg" alt="Concert - Photo 25">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 25</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20250716-WA0103.jpg" alt="Cérémonie - Photo 26">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 26</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20250825-WA0044.jpg" alt="Défilé - Photo 27">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 27</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/IMG-20250825-WA0046.jpg" alt="Concert - Photo 28">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 28</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="ceremonie">
+                    <div class="gallery-image-full">
+                        <img src="image/Screenshot_2023-03-09-20-16-00.png" alt="Cérémonie - Photo 29">
+                        <div class="gallery-overlay">
+                            <h3>Cérémonie</h3>
+                            <p>Moment 29</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="defile">
+                    <div class="gallery-image-full">
+                        <img src="image/Screenshot_20220610-001306_1.jpg" alt="Défilé - Photo 30">
+                        <div class="gallery-overlay">
+                            <h3>Défilé</h3>
+                            <p>Moment 30</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/Snapchat-883202856.jpg" alt="Concert - Photo 31">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 31</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/WhatsApp Image 2026-02-16 at 14.08.30.jpeg" alt="Concert - Photo 32">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 32</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-full" data-category="concert">
+                    <div class="gallery-image-full">
+                        <img src="image/WhatsApp Image 2026-02-16 at 14.08.31.jpeg" alt="Concert - Photo 33">
+                        <div class="gallery-overlay">
+                            <h3>Concert</h3>
+                            <p>Moment 33</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Trompettiste</h3>
+                    <p>Musicien professionnel de trompette</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux Sociaux</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=100079290165742"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/invites/contact/?igsh=quktce6oe7ah&utm_content=re5kcdb"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-spotify"></i></a>
+                        <a href="#"><i class="fab fa-soundcloud"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Trompettiste. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
